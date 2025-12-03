@@ -1,0 +1,19 @@
+.wrapper {
+    padding: 16px;
+    max-width: 400px;
+    margin: 20px auto;
+}
+
+.title {
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.select {
+    width: 100%;
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    background-color: #80B86F;
+}

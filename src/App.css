@@ -1,0 +1,16 @@
+.wrapper{
+padding: 40px;
+background-color: #80B86F;
+
+}
+
+
+.content{
+display: flex;
+flex-direction: column;
+align-items: center;
+background-color:   #58B15F;
+border-radius: 10px;
+border: 6px solid yellowgreen;
+padding: 20px;
+}
